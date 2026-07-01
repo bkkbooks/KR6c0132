@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6c0132/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 般若波羅蜜多心經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T08/T08n0255.xml
+    old_id: T08n0255
+hash: sha256:c2ad080638b9f80048dbdc08088134673a2cd1e6e65ca6cb1224538f17cf89aa

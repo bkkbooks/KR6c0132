@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6c0132/T/v1
+canonical_location: https://kanripo.org/bkk/KR6c0132/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 般若波羅蜜多心經
+  identifiers:
+    krp: KR6c0132
+    cbeta: T08n0255
+    cbeta_old_id: T08n0255
+    authorityid: CA0000169
+    json_key: T0255
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T08/T08n0255.xml
+    old_id: T08n0255
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6c0132_000-T.yaml, hash: 'sha256:c2ad080638b9f80048dbdc08088134673a2cd1e6e65ca6cb1224538f17cf89aa'}
+  - {seq: 1, filename: KR6c0132_001-T.yaml, hash: 'sha256:8d562923ffda8daffde95514dff372d305b14ad034fcc4d0f316bc48c35fe85a'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6c0132_000-T.markers.yaml, hash: 'sha256:4d453abd5f1b8dca5be89086ee83e249bd1f6e40d2e33009689338fbff02f715'}
+  - {seq: 1, role: markers, filename: assets/KR6c0132_001-T.markers.yaml, hash: 'sha256:cb4c7d83a8d3b0091e68ceb4bc73c49dbefc9e5c984a327b8c6d6db24c08cd9e'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6c0132_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 591
+  label: 般若波羅蜜多心經燉煌石室本
+  type: juan
+  level: 1
+hash: sha256:89d50fe1f180af0ad8464afba33f7429ab01d849a325395458e754c6215ebb3f
