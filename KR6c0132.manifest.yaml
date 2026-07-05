@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6c0132_000.yaml, hash: 'sha256:c2ad080638b9f80048dbdc08088134673a2cd1e6e65ca6cb1224538f17cf89aa'}
-  - {seq: 1, filename: KR6c0132_001.yaml, hash: 'sha256:dfebd2a2dbba87b44be18e820f2dea24cf6c4f9d0d43c8ab7d472d9d1378a011'}
+  - {seq: 1, filename: KR6c0132_001.yaml, hash: 'sha256:8d562923ffda8daffde95514dff372d305b14ad034fcc4d0f316bc48c35fe85a'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6c0132_001.markers.yaml, hash: 'sha256:3d00d72b878ca4271c2c71719532a2e6b856a212cdbacb58970b67deb129e48a'}
+  - {seq: 0, role: markers, filename: assets/KR6c0132_000.markers.yaml, hash: 'sha256:9cc208ebd2f55f6fc4f7643573b34571304a4d7d65fc79afe65c7bb2fe471c86'}
+  - {seq: 1, role: markers, filename: assets/KR6c0132_001.markers.yaml, hash: 'sha256:5bcf814572a2951ab1c7e021e6ae2f4a5ccd409f782bd77c2f81994b1ae9ce3a'}
 table_of_contents:
 - ref:
     seq: 1
@@ -36,7 +37,4 @@ table_of_contents:
   label: 般若波羅蜜多心經燉煌石室本
   type: juan
   level: 1
-hash: sha256:2423d1e8d0a63acac483152e7b6aff8112f07827507c52957f972480f442ad98
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:b51737540b0040918f8dc29c3b1ed6de3bb7a69ecd34892bb243e1072824f3bf
